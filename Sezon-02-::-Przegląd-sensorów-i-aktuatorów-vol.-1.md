@@ -8,7 +8,7 @@
 - Pomiar odległości za pomocą fal ultradźwiękowych (czyli ponad 40kHz człowiek nie usłyszy). Więcej o tym znajdziecie tu: https://botland.com.pl/content/144-pomiar-odleglosci-z-wykorzystaniem-arduino-i-czujnika-hc-sr04-lub-us-015
 - Adresowalne diody świecące RGB zwane Nopixel (ładnie). My mamy model WS2812B. Więcej o tym znajdziecie tu: https://learn.adafruit.com/adafruit-neopixel-uberguide/overview
 
-### Wprowadzone polecenia
+### Wprowadzone polecenia, zmienne, stałe, typy itp.
 analogWrite(), analogRead(), Serial.begin(), Serial.println(), 
 
 ### Wprowadzone sensory i aktuatory

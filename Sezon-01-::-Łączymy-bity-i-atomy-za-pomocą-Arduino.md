@@ -1,1 +1,19 @@
-#Sezon 01 :: Łączymy bity i atomy za pomocą Arduino
+# Sezon 01 :: Łączymy bity i atomy za pomocą Arduino
+
+## Poruszone zagadnienia
+- Wprowadzenie: [BLENDING BITS AND ATOMS. FUTURE OF INTERACTION WITH DIGITAL WORLD](https://github.com/CreativeCodingPL/PhysicalComputing/blob/gh-pages/s01_PhysicalComputing.pdf) 
+- Dioda świecąca LED. 
+- PWM, czyli regulacja mocy poprzez pin cyfrowy. Takie udawanie świata analogowego na pinie cyfrowym poprzez zastosowanie pewnej sztuczni zwanej PWM. Więcej o tym tu: https://www.arduino.cc/en/Tutorial/PWM, albo na wypasie (trochę za szczegółowo ;)) opisane tu: http://forbot.pl/blog/artykuly/elektronika/kurs-elektroniki-ii-6-sterowanie-sygnalem-pwm-id9527
+- Serwomechanizm
+
+### Wprowadzone polecenia, zmienne, stałe, typy itp.
+analogWrite(), map(), 
+
+### Wprowadzone sensory i aktuatory
+- Aktuatory: Led (dioda świecąca), Servo (serwomechanizm)
+
+## Praca domowa
+Serwo pokazuje która z dwóch diod ma się zapalić. Im bliżej cosik serwa wskazania diody tym dioda staje się jaśniejsza, czym dalej tym ciemniejsza i jak zaczyna się zbliżać do wskazania drugiej tym druga jaśniejsza itd. Ma być takie wrażenie u obserwatora: a teraz ty się zapal, a teraz ty itd.
+ 
+## Materiały pomocnicze
+Serwo: https://nettigo.pl/products/sg90-serwomechanizm-modelarski

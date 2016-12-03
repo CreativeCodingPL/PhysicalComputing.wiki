@@ -1,8 +1,9 @@
 # Sezon 01 :: Łączymy bity i atomy za pomocą Arduino
 
 ## Poruszone zagadnienia
-- Wprowadzenie: [BLENDING BITS AND ATOMS. FUTURE OF INTERACTION WITH DIGITAL WORLD](https://github.com/CreativeCodingPL/PhysicalComputing/blob/gh-pages/s01_PhysicalComputing.pdf) 
-- Piny cyfrowe jako sposób na sterowanie np. diodą LED. Tryb pracy OUTPUT.
+- Wprowadzenie: [BLENDING BITS AND ATOMS. FUTURE OF INTERACTION WITH DIGITAL WORLD(https://github.com/CreativeCodingPL/PhysicalComputing/blob/gh-pages/s01_PhysicalComputing.pdf) 
+- Piny cyfrowe: https://www.arduino.cc/en/Tutorial/DigitalPins
+- Piny cyfrowe jako sposób na sterowanie np. diodą LED. Tryb pracy OUTPUT. 
 - Dioda świecąca LED. Więcej o diodzie tu: https://learn.adafruit.com/all-about-leds/overview
 - PWM, czyli regulacja mocy poprzez pin cyfrowy. Takie udawanie świata analogowego na pinie cyfrowym poprzez zastosowanie pewnej sztuczni zwanej PWM. Więcej o tym tu: https://www.arduino.cc/en/Tutorial/PWM, albo na wypasie (trochę za szczegółowo ;)) opisane tu: http://forbot.pl/blog/artykuly/elektronika/kurs-elektroniki-ii-6-sterowanie-sygnalem-pwm-id9527
 - Serwomechanizm, czyli silniczek z przekładnią i końcówką (na którą możemy zakładać "cosiki" zwane też orczykami), którą możemy ustawić pod kontem od 0 do 180 stopni. Więcej o serwomechanizmie tu: https://learn.adafruit.com/adafruit-arduino-lesson-14-servo-motors/  

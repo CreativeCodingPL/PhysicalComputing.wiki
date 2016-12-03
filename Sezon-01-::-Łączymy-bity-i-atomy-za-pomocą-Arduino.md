@@ -19,6 +19,7 @@ digitalWrite(), delay(), analogWrite(), map(), Servo, Servo.write(), Servo.attac
 Serwo pokazuje która z dwóch diod ma się zapalić. Im bliżej cosik serwa wskazania diody tym dioda staje się jaśniejsza, czym dalej tym ciemniejsza i jak zaczyna się zbliżać do wskazania drugiej tym druga jaśniejsza itd. Ma być takie wrażenie u obserwatora: a teraz ty się zapal, a teraz ty itd.
  
 ## Materiały pomocnicze
+- Learn Arduino - fajny kurs zrobiony przez adafruit: https://learn.adafruit.com/series/learn-arduino
 - Arduino strona projektu: https://www.arduino.cc
 - Arduino podstawowe przykłady: https://www.arduino.cc/en/Tutorial/BuiltInExamples
 - Dioda LED: https://nettigo.pl/products/dioda-led-czerwona-10-mm-40-100-mcd-60-st

@@ -10,7 +10,7 @@
 - Biblioteka Servo: https://www.arduino.cc/en/Reference/Servo
 
 ### Wprowadzone polecenia, zmienne, stałe, typy itp.
-digitalWrite(), delay(), analogWrite(), map(), Servo, Servo.write(), Servo.attach(), OUTPUT
+digitalWrite(), delay(), analogWrite(), map(), Servo, Servo.write(), Servo.attach(), OUTPUT, pinMode()
 
 ### Wprowadzone sensory i aktuatory
 - Aktuatory: Led (dioda świecąca), Servo (serwomechanizm)

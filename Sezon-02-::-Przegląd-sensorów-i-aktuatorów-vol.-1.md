@@ -10,7 +10,7 @@
 - Adresowalne diody świecące RGB zwane Nopixel (ładnie). My mamy model WS2812B. Więcej o tym znajdziecie tu: https://learn.adafruit.com/adafruit-neopixel-uberguide/overview
 
 ### Wprowadzone polecenia, zmienne, stałe, typy itp.
-analogWrite(), analogRead(), Serial.begin(), Serial.println(), INPUT_PULLUP
+analogWrite(), analogRead(), Serial.begin(), Serial.println(), INPUT_PULLUP, constrain(), 
 
 ### Wprowadzone sensory i aktuatory
 - Sensory: Czujnik odległości, Przycisk, Potencjometr obrotowy

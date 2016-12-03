@@ -1,7 +1,7 @@
 # Sezon 01 :: Łączymy bity i atomy za pomocą Arduino
 
 ## Poruszone zagadnienia
-- Wprowadzenie: [BLENDING BITS AND ATOMS. FUTURE OF INTERACTION WITH DIGITAL WORLD(https://github.com/CreativeCodingPL/PhysicalComputing/blob/gh-pages/s01_PhysicalComputing.pdf) 
+- Wprowadzenie: [BLENDING BITS AND ATOMS. FUTURE OF INTERACTION WITH DIGITAL WORLD](https://github.com/CreativeCodingPL/PhysicalComputing/blob/gh-pages/s01_PhysicalComputing.pdf) 
 - Piny cyfrowe: https://www.arduino.cc/en/Tutorial/DigitalPins
 - Piny cyfrowe jako sposób na sterowanie np. diodą LED. Tryb pracy OUTPUT. 
 - Dioda świecąca LED. Więcej o diodzie tu: https://learn.adafruit.com/all-about-leds/overview

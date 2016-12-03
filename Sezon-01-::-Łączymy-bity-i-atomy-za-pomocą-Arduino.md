@@ -7,7 +7,7 @@
 - Serwomechanizm
 
 ### Wprowadzone polecenia, zmienne, stałe, typy itp.
-analogWrite(), map(), 
+analogWrite(), map(), Servo, Servo.write(), Servo.attach()
 
 ### Wprowadzone sensory i aktuatory
 - Aktuatory: Led (dioda świecąca), Servo (serwomechanizm)

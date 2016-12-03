@@ -2,12 +2,13 @@
 
 ## Poruszone zagadnienia
 - Wprowadzenie: [BLENDING BITS AND ATOMS. FUTURE OF INTERACTION WITH DIGITAL WORLD](https://github.com/CreativeCodingPL/PhysicalComputing/blob/gh-pages/s01_PhysicalComputing.pdf) 
+- Piny cyfrowe jako sposób na sterowanie np. diodą LED. Tryb pracy OUTPUT.
 - Dioda świecąca LED. 
 - PWM, czyli regulacja mocy poprzez pin cyfrowy. Takie udawanie świata analogowego na pinie cyfrowym poprzez zastosowanie pewnej sztuczni zwanej PWM. Więcej o tym tu: https://www.arduino.cc/en/Tutorial/PWM, albo na wypasie (trochę za szczegółowo ;)) opisane tu: http://forbot.pl/blog/artykuly/elektronika/kurs-elektroniki-ii-6-sterowanie-sygnalem-pwm-id9527
 - Serwomechanizm
 
 ### Wprowadzone polecenia, zmienne, stałe, typy itp.
-analogWrite(), map(), Servo, Servo.write(), Servo.attach()
+digitalWrite(), delay(), analogWrite(), map(), Servo, Servo.write(), Servo.attach(), OUTOUT
 
 ### Wprowadzone sensory i aktuatory
 - Aktuatory: Led (dioda świecąca), Servo (serwomechanizm)

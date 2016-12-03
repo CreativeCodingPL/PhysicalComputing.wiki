@@ -1,9 +1,10 @@
 # Sezon 02 :: Przegląd sensorów i aktuatorów vol. 1
 
 ## Poruszone zagadnienia
+- Piny cyfrowe jako wejścia sygnałów, czyli pn. odczytywanie stanu przycisku. Tryb pracy INPUT.
+- Tryb pracy pinu INPUT_PULLUP, czyli o włączaniu wewnętrznego rezystora za pomocą kodu. WoW! Można tworzyć obwody elektroniczne kodem?!
 - Serial, czyli przesyłanie danych pomiędzy Arduino i komputerem. Podgląd transmisji z pomocą serial monitor.
 - Wejścia analogowe, czyli o przetwarzaniu wartości ciągłych ze świata rzeczywistego na postać cyfrową np. temperatura, waga, jasność światłą itp. Więcej o tym tu: https://www.arduino.cc/en/Tutorial/AnalogInput
-- INPUT_PULLUP, czyli o włączaniu wewnętrznego rezystora za pomocą kodu. WoW! Można tworzyć obwody elektroniczne kodem?!
 - Potencjometr obrotowy, czyli zamiana konta obrotu na opór, który możemy zamienić na napięcie i odczytać wejściem analogowym :D więcej o tym tu: https://www.arduino.cc/en/tutorial/potentiometer
 - PWM, czyli regulacja mocy poprzez pin cyfrowy. Takie udawanie świata analogowego na pinie cyfrowym poprzez zastosowanie pewnej sztuczni zwanej PWM. Więcej o tym tu: https://www.arduino.cc/en/Tutorial/PWM, albo na wypasie (trochę za szczegółowo ;)) opisane tu: http://forbot.pl/blog/artykuly/elektronika/kurs-elektroniki-ii-6-sterowanie-sygnalem-pwm-id9527
 - Pomiar odległości za pomocą fal ultradźwiękowych (czyli ponad 40kHz człowiek nie usłyszy). Więcej o tym znajdziecie tu: https://botland.com.pl/content/144-pomiar-odleglosci-z-wykorzystaniem-arduino-i-czujnika-hc-sr04-lub-us-015

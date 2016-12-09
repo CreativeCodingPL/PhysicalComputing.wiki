@@ -1,1 +1,0 @@
-[Kod do czujnika pojemnosciowego](http://playground.arduino.cc/Code/CapacitiveSensor)

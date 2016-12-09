@@ -13,7 +13,8 @@
 - Sensory: Fotorezystor, akcelerometr, żyroskop
 
 ## Praca domowa
-> Granie na czym popadanie. 
+_Granie na czym popadanie._
+ 
 Korzystając z funkcji wykrywania dotyku (z przykładu dotyk) i brzęczyka (buzzera) stworzyć instrument muzyczny z czego popadnie np. owoce, warzywa, rośliny, ludzie ....  
 **Żeby wszyscy mogli posłuchać nagrajcie na wideo działanie instalacji wrzućcie na slacka pod #domowe.** 
  

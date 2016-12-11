@@ -1,4 +1,4 @@
-# Sezon 03 :: Przegląd sensorów i aktuatorów vol. 3
+# Sezon 03 :: Przegląd sensorów i aktuatorów vol. 2
 
 ## Poruszone zagadnienia
 - Pomiar natężenia światła, czyli fotorezystor.

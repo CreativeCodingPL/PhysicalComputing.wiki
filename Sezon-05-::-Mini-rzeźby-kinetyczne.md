@@ -11,4 +11,5 @@
 ## Praca domowa
 
 ## Materiały pomocnicze 
-Jak działa stepper motor: 
+
+- Jak działa stepper motor: https://youtu.be/B86nqDRskVU

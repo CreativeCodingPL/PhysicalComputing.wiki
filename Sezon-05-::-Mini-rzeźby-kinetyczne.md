@@ -8,7 +8,7 @@
 - polecenia: stepper.step(kierunek obrotu), CheapStepper stepper (pin,pin,pin,pin), stepper.setRpm(ile obrotów na minute), stepper.moveCW(kroki), stepper.moveToCW(kroki), stepper.moveDegreesCW(stopnie); stepper.moveToDegreeCCW(stopnie);
 
 ## Praca domowa
-Przemyśleć jak dokończyć na następnych zajęciach to co zcaczeliście na tych.
+Mini rzeźba kinetyczna napędzana silnikiem krokowym. Dokończyć to co zcaczeliście na tych zajęciach.
 
 ## Materiały pomocnicze 
 - Jak działa stepper motor: https://youtu.be/B86nqDRskVU

@@ -1,4 +1,4 @@
-# Sezon 05 :: Mini rzeźby kinetyczne
+# Sezon 05 :: Mini rzeźby kinetyczne vol. 1
 
 ## Poruszone zagadnienia
 - Sterowanie stepper motor. Jak jest zbudowany? Jak działa i jak go kontrolować za pomocą arduino?
